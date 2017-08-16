@@ -4,7 +4,7 @@ Key account managers usually play a important part in the continuous achievement
 
 You've set up yourself inside your firm and among your customers as a strong Key Account Manager. You have your finger on the beat of each of your customers' business sectors. You're proactive in keeping the lines of correspondence open between your office and your key accounts. Additionally, you follow up on each transaction, and you are continually searching for new chances to improve your aptitudes. These are not terrible, but rather consider the possibility that you could take it to another level. Maybe you know deep inside you that you could be improving. Here are a couple of things to consider if  you need to improve as a key account manager.
 
-**- Be a Good Relationship Builder **
+**Be a Good Relationship Builder**
 
 You've definitely know the nuances of your key accounts. You make a research into their business sectors and industry news. You comprehend the estimation of criticism and you utilize it. Are you well familiar with other colleagues? When you ask how a customer is getting along, would you say you are tuning in for hints that can give you a superior comprehension of the decision makers on her side of the table? 
 
