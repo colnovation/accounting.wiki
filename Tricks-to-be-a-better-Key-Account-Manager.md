@@ -12,12 +12,12 @@ Frequently, where you might be effective in conveying your services and items to
 
 When you have a strong feeling of your customer's objectives, make sure to convey them to your partners and senior managers. While it's critical for you to be the primary communicator and backer for your customer's sake, despite everything you need support from your own particular team.
 
-**- Optimize your Organization **
+**Optimize your Organization**
 
 How productive is your Key Account Management technique? How would you track your communications, measurements and your customer's key due dates? Keep clear notes on your customer collaborations and a timetable for keeping up a proactive way to deal with customer care. Make sure to factor in statistical surveying tasks specific to your customers' specialties so you can better foresee their requirements. Locate the correct association tools for your own style, and make the most out of them. 
 
 All around archived records and timetables enable you to rapidly draft briefs for your partners and senior management when they should be educated of your customers' needs. Obviously, sorted out and cutting-edge information makes you resemble a key account management god when your customer makes an unscheduled call. 
 
-**- Keep Looking Forward **
+**Keep Looking Forward**
 
 That is the mantra of any awesome KAM. By asking the correct inquiries, making an interpretation of your customers' feedback into noteworthy plans for progress, keeping a record of your advance and objectives, and by staying up to date with showcase patterns, you'll be in the best position to help your customers. You'll keep on improving as your senses and habits develop. Before they even approach you, you will be there already. This makes you an indispensable player in the accomplishments of both your customers and your association.
