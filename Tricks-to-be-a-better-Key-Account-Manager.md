@@ -16,7 +16,7 @@ When you have a strong feeling of your customer's objectives, make sure to conve
 
 How productive is your Key Account Management technique? How would you track your communications, measurements and your customer's key due dates? Keep clear notes on your customer collaborations and a timetable for keeping up a proactive way to deal with customer care. Make sure to factor in statistical surveying tasks specific to your customers' specialties so you can better foresee their requirements. Locate the correct association tools for your own style, and make the most out of them. 
 
-All around archived records and timetables enable you to rapidly draft briefs for your partners and senior management when they should be educated of your customers' needs. Obviously, sorted out and cutting-edge information makes you resemble a key account management god when your customer makes an unscheduled call. 
+All around archived records and timetables enable you to rapidly draft briefs for your partners and senior management when they should be educated of your customers' needs. Obviously, sorted out and cutting-edge information makes you resemble a [key account management](https://www.kapta.com/) god when your customer makes an unscheduled call. 
 
 **Keep Looking Forward**
 
