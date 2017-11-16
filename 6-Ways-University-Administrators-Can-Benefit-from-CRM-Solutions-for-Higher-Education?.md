@@ -27,4 +27,5 @@ The ever-increasingcommunity of graduates is, in fact, an integral part any high
 So, keeping them engaged and interconnected forges strong relationships among them and the institution, leading possibly to more significant donations and state financing, improved visibility and increased numbers of new students.CRM can help in this regard too. 
 
 **To Sum It Up**
+
 Summing it up, CRM software, especially when tailored to the needs and wishes of a higher education institution is a highly efficient tool that will afford ameliorated visibility, better communications between its personnel and departments, facilitate public relations and student enrollment, monitor their progress and possible issues, and simplifying their solution. What more can an institution of this kind possibly ask? 
