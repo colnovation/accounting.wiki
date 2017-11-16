@@ -3,7 +3,7 @@ Among these networks, theone connected the institution’s students is apparentl
 
 [Using a proper CRM tool](http://www.netugroup.com/en/home) is the ideal solution towards this goal, while its features can be accessedvia smartphones or tablets – which means it can be used by almost all students and personnel.  
 
-**•	StreamlinedRecruiting &Admitting Procedures **
+**•	Streamlined Recruiting & Admitting Procedures **
 
 Effective recruitment of students is the very cornerstone of any higher education institution. CRM tools tailored for such institutions ameliorate recruiting procedures and, obviously, results while raising the institution’s visibility to new levels. 
 
